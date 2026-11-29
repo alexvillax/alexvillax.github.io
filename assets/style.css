@@ -595,3 +595,5 @@ h1 { font-weight: 400 !important; }
 .cv-tight li { font-size: .86rem; line-height: 1.45; margin-bottom: .3rem; }
 
 .cv-pts li { font-size: .86rem; line-height: 1.45; margin-bottom: .3rem; }
+
+@media (min-width: 921px) { .grid.four .card { grid-column: span 6; } }
